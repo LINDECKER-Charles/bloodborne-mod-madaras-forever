@@ -2,10 +2,6 @@
 
 [English](TECHNICAL.md) · **Français**
 
-> [!WARNING]
-> **En développement, pas stable.** Le mod est construit et testé sur les fichiers du jeu, pas encore joué : les
-> vérifications de [À vérifier en jeu](#à-vérifier-en-jeu-pas-encore-vu-en-jeu) restent ouvertes.
-
 Tout ce qui suit a été lu dans les fichiers de Bloodborne 1.09 (CUSA03173), sauf mention contraire : **[vu par le
 joueur]** pour ce que le joueur a vu en jeu, **[déduit]** pour ce qui découle de la façon dont un événement est écrit,
 **[pas encore vu en jeu]** pour ce qui reste à vérifier. Les numéros d'événements et de drapeaux sont ceux du jeu.
@@ -99,7 +95,9 @@ dans les trois cartes ; le jeu lui-même lit des drapeaux d'autres cartes (par e
 - Que NG+ efface ou non 12700909 relève du jeu : le mod le suit. **[pas encore vu en jeu]**
 - Seamless co-op : les fichiers d'événements de `<game>-mods` l'emportent sur la fusion, comme pour tout mod bbmod.
 
-## À vérifier en jeu **[pas encore vu en jeu]**
+## Vérifié en jeu **[vu par le joueur]**
+
+Confirmé en jeu sous bbport et sous shadPS4, avec le mod construit depuis la version 1.09 :
 
 1. Quête terminée (6813 allumé), rune Impurity portée, Cloche de chasseur du temps jadis possédée, Ombres de Yharnam
    en vie : la marque s'affiche dans les Bois interdits, et sonner la cloche invoque Madaras.
@@ -151,18 +149,21 @@ dotnet run --project src/MadarasForever -- status bbport
 | `src/MadarasForever/Events` | L'événement de marque, la vérification du jeu et les identifiants dont il dépend. |
 | `src/MadarasForever/Packaging` | Le paquet bbmod (`madaras-forever`). |
 | `src/MadarasForever/Deployment` | Détection de bbport, de son jeu et de son dossier de mods. |
-| `release/` | Packaging de release (`package.ps1`) et les fichiers livrés à côté de l'exécutable. |
+| `release/` | Packaging de release (`package.ps1`), les fichiers livrés à côté de l'exécutable, le fichier prêt à l'emploi (`ready.ps1`, `ready/`) et le publieur Nexus Mods (`nexus/`, Python). |
 
 `release/package.ps1` construit l'archive Windows autonome dans `artifacts/` ; la CI la construit à chaque push et pull
-request. Aucune release n'est publiée tant que le mod est en développement : voir
-[CONTRIBUTING.md](../CONTRIBUTING.md#releases).
+request, et la publie en release GitHub quand la version change sur `main`. Le fichier prêt à l'emploi a besoin du
+jeu : le mainteneur le construit depuis cette release (`release/ready.ps1`) et l'ajoute à la release, d'où il part sur
+Nexus Mods. Voir [CONTRIBUTING.md](../CONTRIBUTING.md#releases) et [docs/nexus/README.md](nexus/README.md).
 
 ## Mentions légales
 
 Projet de fans non officiel, non affilié à FromSoftware ni à Sony Interactive Entertainment, et non approuvé par eux.
 Bloodborne est une marque de Sony Interactive Entertainment. Ce dépôt ne contient **aucun fichier du jeu** : l'outil
 construit le mod sur votre machine à partir de votre propre copie du jeu. Les fichiers qu'il génère (le paquet
-`madaras-forever`, la fusion `zz-bbmod`) contiennent des données de FromSoftware : ne pas les redistribuer.
+`madaras-forever`, la fusion `zz-bbmod`) et le fichier prêt à l'emploi (trois fichiers d'événements de la 1.09, avec
+les événements du mod ajoutés) contiennent des données de FromSoftware : ne pas les redistribuer ; partager plutôt la
+page du mod.
 
 Code sous [licence MIT](../LICENSE). Le logo de Bloodborne Legendary Run appartient à son projet et n'est pas couvert
 par la licence MIT (voir [docs/images/CREDITS.md](images/CREDITS.md)).
