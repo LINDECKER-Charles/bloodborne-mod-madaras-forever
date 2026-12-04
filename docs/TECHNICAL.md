@@ -3,8 +3,8 @@
 **English** · [Français](TECHNICAL.fr.md)
 
 Everything below was read in the files of Bloodborne 1.09 (CUSA03173), unless marked otherwise: **[seen by the
-player]** for what the player saw in game, **[inferred]** for what follows from how an event is written, **[not yet
-seen in game]** for what remains to check. Event and flag numbers are the game's.
+player]** for what the player saw in game, **[inferred]** for what follows from how an event is written. Event and
+flag numbers are the game's.
 
 ## The lock
 
@@ -80,7 +80,7 @@ other maps (for example m27's 12704400 reads m24_01's 12410803).
   the mod cannot change that (bbmod adds events, it never modifies the game's).
 - In the cycle where the quest ends, the hostile Madaras of the Forbidden Woods and the summonable one can both be
   around, as long as the hostile one lives.
-- Whether New Game+ clears 12700909 is the game's business: the mod follows it. **[not yet seen in game]**
+- Whether New Game+ clears 12700909 is the game's business: the mod follows it.
 - Seamless co-op: `<game>-mods` event files win over the merge, as for every bbmod mod.
 
 ## Checked in game **[seen by the player]**

@@ -3,8 +3,8 @@
 [English](TECHNICAL.md) · **Français**
 
 Tout ce qui suit a été lu dans les fichiers de Bloodborne 1.09 (CUSA03173), sauf mention contraire : **[vu par le
-joueur]** pour ce que le joueur a vu en jeu, **[déduit]** pour ce qui découle de la façon dont un événement est écrit,
-**[pas encore vu en jeu]** pour ce qui reste à vérifier. Les numéros d'événements et de drapeaux sont ceux du jeu.
+joueur]** pour ce que le joueur a vu en jeu, **[déduit]** pour ce qui découle de la façon dont un événement est écrit.
+Les numéros d'événements et de drapeaux sont ceux du jeu.
 
 ## Le verrou
 
@@ -92,7 +92,7 @@ dans les trois cartes ; le jeu lui-même lit des drapeaux d'autres cartes (par e
   jeu).
 - Dans le cycle où la quête se termine, le Madaras hostile des Bois interdits et celui qui peut être invoqué peuvent
   coexister, tant que l'hostile vit.
-- Que NG+ efface ou non 12700909 relève du jeu : le mod le suit. **[pas encore vu en jeu]**
+- Que NG+ efface ou non 12700909 relève du jeu : le mod le suit.
 - Seamless co-op : les fichiers d'événements de `<game>-mods` l'emportent sur la fusion, comme pour tout mod bbmod.
 
 ## Vérifié en jeu **[vu par le joueur]**

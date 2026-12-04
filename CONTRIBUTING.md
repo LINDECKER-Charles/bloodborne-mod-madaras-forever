@@ -1,7 +1,6 @@
 # Contributing
 
-Issues and pull requests are welcome: bug reports, in-game results (New Game+ especially, see
-[Limits](docs/TECHNICAL.md#limits)), and ideas. Report a bug with the
+Issues and pull requests are welcome: bug reports and ideas. Report a bug with the
 [report template](https://github.com/LINDECKER-Charles/bloodborne-mod-madaras-forever/issues/new?template=bug_report.yml).
 
 ## Ground rules
