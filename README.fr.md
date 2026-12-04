@@ -24,10 +24,14 @@
 > sauvegardée, et [signalez ce que vous observez](https://github.com/LINDECKER-Charles/bloodborne-mod-madaras-forever/issues/new?template=bug_report.yml),
 > que ça marche ou non.
 
+<p align="center"><img src="docs/images/banner.png" alt="Madaras forever — le cadet des jumeaux Madaras reste invocable une fois la quête de Valtr terminée" width="100%"></p>
+
 <p align="center">
   Le cadet des jumeaux Madaras reste invocable une fois la quête de Valtr terminée.<br>
   <b>Devenir maître de la Ligue ne vous coûte plus votre invocation.</b>
 </p>
+
+<p align="center"><img src="docs/images/how-it-works.png" alt="Dans le jeu, finir la quête de Valtr et prendre le Heaume de fer du Maître fait disparaître pour de bon la marque d'invocation de Madaras ; avec le mod, portez la rune Impurity, sa marque revient dans les Bois interdits, à Byrgenwerth et dans le Cauchemar du chasseur, sonnez la Cloche de chasseur du temps jadis et il vient" width="100%"></p>
 
 Dans le jeu, prendre le Heaume de fer du Maître à la fin de la quête de Valtr fait de vous le maître de la Ligue, et
 le jeu n'affiche alors plus jamais la marque d'invocation de Madaras, dans aucune NG+ : la partie est condamnée. Avec
@@ -42,6 +46,8 @@ fusionné avec vos autres mods bbmod dans `zz-bbmod`, par-dessus les fichiers qu
 remplacer.
 
 ## Installer
+
+<p align="center"><img src="docs/images/install.png" alt="Installation : récupérer la version de développement ou compiler depuis les sources, double-cliquer install-bbport.cmd ou glisser le dossier du jeu shadPS4 sur install-shadps4.cmd, garder zz-bbmod en dernier, puis lancer le jeu" width="100%"></p>
 
 Pas de release tant que le mod est en développement. Deux façons de l'essayer :
 
@@ -98,5 +104,7 @@ Fonctionnement, garde-fous et limites, vérifications en jeu encore ouvertes, li
 ---
 
 <sub>Projet de fan non officiel, sans lien avec FromSoftware ni Sony Interactive Entertainment. Bloodborne est une
-marque de Sony Interactive Entertainment. Code sous [licence MIT](LICENSE). Le logo Bloodborne Legendary Run appartient
-à son projet et n'est pas couvert par la licence MIT ([crédits](docs/images/CREDITS.md)).</sub>
+marque de Sony Interactive Entertainment. Code sous [licence MIT](LICENSE). Les illustrations
+montrent des images du jeu © FromSoftware / Sony Interactive Entertainment, via bloodborne-wiki.com, et le logo
+Bloodborne Legendary Run appartient à son projet : ni les unes ni l'autre ne relèvent de la licence MIT
+([crédits](docs/images/CREDITS.md)).</sub>
