@@ -30,9 +30,8 @@ body:
     id: check
     attributes:
       label: In-game check
-      description: The step of [To check in game](https://github.com/LINDECKER-Charles/bloodborne-mod-madaras-forever/blob/main/docs/TECHNICAL.md#to-check-in-game-not-yet-seen-in-game) you ran, if any.
+      description: The step of [To check in game](https://github.com/LINDECKER-Charles/bloodborne-mod-madaras-forever/blob/main/docs/TECHNICAL.md#to-check-in-game-not-yet-seen-in-game) you ran. None for an issue with the tool itself.
       options:
-        - None (the tool itself)
         - 1. Forbidden Woods, mark and summon
         - 2. Rune off and on, rest at a lamp
         - 3. Byrgenwerth or Hunter's Nightmare
