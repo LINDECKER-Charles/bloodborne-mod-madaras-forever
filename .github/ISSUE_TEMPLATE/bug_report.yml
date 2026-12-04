@@ -1,11 +1,10 @@
-name: Bug or in-game test report
-description: The tool fails, the mod does not behave as described, or you ran one of the in-game checks.
+name: Bug report
+description: The tool fails, or the mod does not behave as described.
 labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        The mod is in development and not yet confirmed in game: every in-game result helps, including "it works".
         Never attach game files or the files the tool generates (`*.dcx`, the `zz-bbmod` folder): they contain
         FromSoftware data.
   - type: dropdown
@@ -18,19 +17,28 @@ body:
         - both
     validations:
       required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How did you install the mod?
+      options:
+        - With the tool, from GitHub (install-bbport.cmd, install-shadps4.cmd or bb-madaras-forever install)
+        - Ready-to-use file (game 1.09), from GitHub or Nexus Mods
+    validations:
+      required: true
   - type: input
     id: versions
     attributes:
       label: Versions
       description: Tool version (`bb-madaras-forever --version`), game patch, bbport or shadPS4 version.
-      placeholder: bb-madaras-forever 0.1.0, Bloodborne 1.09, bbport …
+      placeholder: bb-madaras-forever 1.0.0, Bloodborne 1.09, bbport …
     validations:
       required: true
   - type: dropdown
     id: check
     attributes:
       label: In-game check
-      description: The step of [To check in game](https://github.com/LINDECKER-Charles/bloodborne-mod-madaras-forever/blob/main/docs/TECHNICAL.md#to-check-in-game-not-yet-seen-in-game) you ran. None for an issue with the tool itself.
+      description: The step of [Checked in game](https://github.com/LINDECKER-Charles/bloodborne-mod-madaras-forever/blob/main/docs/TECHNICAL.md#checked-in-game-seen-by-the-player) that no longer holds for you, if any. None for an issue with the tool itself.
       options:
         - 1. Forbidden Woods, mark and summon
         - 2. Rune off and on, rest at a lamp

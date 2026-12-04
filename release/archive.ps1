@@ -1,8 +1,21 @@
 <#
 .SYNOPSIS
     New-ReleaseArchive: zips a staged folder, once it holds exactly the expected files, and writes its SHA-256 next to
-    the zip. Dot-sourced by package.ps1.
+    the zip. Get-ToolArchiveName and Get-ReadyArchiveName: the names of the two assets of a GitHub release, the tool
+    (built by CI) and the mod ready to use (built by ready.ps1, also the "ready" file of release/nexus.json).
+    Dot-sourced by package.ps1 and ready.ps1.
 #>
+
+function Get-ToolArchiveName {
+    param([Parameter(Mandatory)] [string] $Version)
+    "bb-madaras-forever-$Version-win-x64.zip"
+}
+
+function Get-ReadyArchiveName {
+    param([Parameter(Mandatory)] [string] $Version)
+    $declaration = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'nexus.json') -Raw | ConvertFrom-Json
+    $declaration.files.ready.archiveName.Replace('{version}', $Version)
+}
 
 function New-ReleaseArchive {
     [CmdletBinding()]
@@ -40,6 +53,7 @@ function New-ReleaseArchive {
     }
 
     $hash = (Get-FileHash -LiteralPath $Zip -Algorithm SHA256).Hash.ToLowerInvariant()
-    Set-Content -LiteralPath "$Zip.sha256" -Value "$hash  $(Split-Path -Leaf $Zip)" -Encoding Ascii
+    # LF, as sha256sum writes it: with Set-Content's CRLF, `sha256sum -c` looks for a file name ending in CR.
+    [System.IO.File]::WriteAllText("$Zip.sha256", "$hash  $(Split-Path -Leaf $Zip)`n", [System.Text.Encoding]::ASCII)
     $Zip
 }

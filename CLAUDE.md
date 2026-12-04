@@ -28,9 +28,12 @@ fusionné dans `zz-bbmod`), généré par un outil C# depuis les fichiers que le
 - Après modification : `dotnet build BloodborneMadarasForever.slnx` (warnings = erreurs) et
   `dotnet test BloodborneMadarasForever.slnx` (avec `BB_GAME_DIR` ou `gameDir` de `local.settings.json` vers le jeu,
   sinon les tests du jeu sont ignorés). Archive : `.\release\package.ps1` (dans `artifacts/`).
-- En développement : le dépôt est public avec un avertissement « pas stable » (README, fiche technique, archive), et
-  aucune release n'est publiée tant que la variable de dépôt `PUBLISH_RELEASE` n'est pas `true` (à poser une fois les
-  vérifications en jeu passées ; un tag `v*` est immuable). Retirer alors les avertissements. Voir `CONTRIBUTING.md`.
+- Publieur Nexus (`release/nexus`) : `python -m unittest discover --start-directory release/tests --top-level-directory .`
+  et `python -m release.nexus check --version <version>`.
+- Release : une `<Version>` nouvelle arrivée sur `main` est publiée par la CI (tag `v*` immuable). Le fichier Nexus
+  prêt à l'emploi (les trois EMEVD fusionnés pour la 1.09) : `.\release\ready.ps1 -Version <version> -Game <dump>
+  -Upload` sur le poste, une fois la release publiée ; jamais en CI, jamais sur le dump ni son `-mods`. Voir
+  `docs/nexus/README.md`.
 
 ## commit
 

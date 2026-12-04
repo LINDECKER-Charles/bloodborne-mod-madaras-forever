@@ -1,0 +1,8 @@
+{
+  "game": "Bloodborne CUSA03173, patch 1.09 (param.sfo 01.09, update merged into the dump)",
+  "sources": {
+    "event/m27_00_00_00.emevd.dcx": "4e2a45b313d8f05567098dfec72fff09db95db9cf08775e0b0775b541f3f0b6c",
+    "event/m32_00_00_00.emevd.dcx": "4a09a4dd3a26ab8b56f4f9d426b88949d3fde336b84773a7ea7ba0fb86c93524",
+    "event/m34_00_00_00.emevd.dcx": "630e354e45a85665651e15e4a50d79fc1462d925e2dbdb07d02ceccff20ff1bb"
+  }
+}

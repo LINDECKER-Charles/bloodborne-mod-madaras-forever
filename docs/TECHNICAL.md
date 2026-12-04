@@ -2,13 +2,9 @@
 
 **English** · [Français](TECHNICAL.fr.md)
 
-> [!WARNING]
-> **In development, not stable.** The mod is built and tested on the game files, not yet played: the checks of
-> [To check in game](#to-check-in-game-not-yet-seen-in-game) are still open.
-
 Everything below was read in the files of Bloodborne 1.09 (CUSA03173), unless marked otherwise: **[seen by the
-player]** for what the player saw in game, **[inferred]** for what follows from how an event is written, **[not yet
-seen in game]** for what remains to check. Event and flag numbers are the game's.
+player]** for what the player saw in game, **[inferred]** for what follows from how an event is written. Event and
+flag numbers are the game's.
 
 ## The lock
 
@@ -84,10 +80,12 @@ other maps (for example m27's 12704400 reads m24_01's 12410803).
   the mod cannot change that (bbmod adds events, it never modifies the game's).
 - In the cycle where the quest ends, the hostile Madaras of the Forbidden Woods and the summonable one can both be
   around, as long as the hostile one lives.
-- Whether New Game+ clears 12700909 is the game's business: the mod follows it. **[not yet seen in game]**
+- Whether New Game+ clears 12700909 is the game's business: the mod follows it.
 - Seamless co-op: `<game>-mods` event files win over the merge, as for every bbmod mod.
 
-## To check in game **[not yet seen in game]**
+## Checked in game **[seen by the player]**
+
+Confirmed in game on bbport and shadPS4, with the mod built from patch 1.09:
 
 1. Quest over (6813 on), Impurity rune worn, Old Hunter Bell owned, Shadows of Yharnam alive: the mark shows in the
    Forbidden Woods, and ringing the bell summons Madaras.
@@ -138,18 +136,20 @@ dotnet run --project src/MadarasForever -- status bbport
 | `src/MadarasForever/Events` | The mark event, the game check and the identifiers it relies on. |
 | `src/MadarasForever/Packaging` | The bbmod package (`madaras-forever`). |
 | `src/MadarasForever/Deployment` | Finding bbport, its game and its mods folder. |
-| `release/` | Release packaging (`package.ps1`) and the files shipped next to the executable. |
+| `release/` | Release packaging (`package.ps1`), the files shipped next to the executable, the ready-to-use file (`ready.ps1`, `ready/`) and the Nexus Mods publisher (`nexus/`, Python). |
 
 `release/package.ps1` builds the self-contained Windows archive into `artifacts/`; CI builds it on every push and
-pull request. No release is published while the mod is in development: see
-[CONTRIBUTING.md](../CONTRIBUTING.md#releases).
+pull request, and publishes it as a GitHub release when the version changes on `main`. The ready-to-use file needs the
+game: the maintainer builds it from that release (`release/ready.ps1`) and adds it to the release, and from there to
+Nexus Mods. See [CONTRIBUTING.md](../CONTRIBUTING.md#releases) and [docs/nexus/README.md](nexus/README.md).
 
 ## Legal
 
 Unofficial fan project, not affiliated with or endorsed by FromSoftware or Sony Interactive Entertainment. Bloodborne
 is a trademark of Sony Interactive Entertainment. This repository contains **no game file**: the tool builds the mod
 on your machine from your own copy of the game. The files it generates (the `madaras-forever` package, the
-`zz-bbmod` merge) contain FromSoftware data: do not redistribute them.
+`zz-bbmod` merge) and the ready-to-use file (three event files of patch 1.09, with the mod's events added) contain
+FromSoftware data: do not redistribute them; link the mod's page instead.
 
 Code under the [MIT license](../LICENSE). The Bloodborne Legendary Run logo belongs to its project and is not covered
 by the MIT license (see [docs/images/CREDITS.md](images/CREDITS.md)).

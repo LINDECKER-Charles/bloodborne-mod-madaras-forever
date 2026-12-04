@@ -25,7 +25,7 @@ internal static class GameIds
     /// <summary>
     /// The Forbidden Woods' event that awards the Madaras Whistle when <see cref="HostileMadaras"/> dies. It starts by
     /// jumping over its body once it is over (1003:101 type 1) and does not restart: its own flag is then on from his
-    /// death on. Read from its structure, not yet seen in game.
+    /// death on. Read from its structure.
     /// </summary>
     public const int MadarasSlainEvent = 12700909;
 
