@@ -1,8 +1,8 @@
 # Publication sur Nexus Mods
 
-Page du mod : à créer (brouillon préparé le 2026-12-04, à valider puis publier par le mainteneur). Ce fichier dit quoi
-mettre dans chaque champ du formulaire, et comment les versions suivantes partent d'elles-mêmes. Tout le texte destiné
-aux joueurs est dans ce dossier.
+Page du mod : <https://www.nexusmods.com/bloodborne/mods/861>, créée le 2026-12-04 avec la 1.0.0, fichier envoyé à la
+main. Ce fichier garde ce qui a été mis dans chaque champ du formulaire, et dit comment les versions suivantes partent
+d'elles-mêmes. Tout le texte destiné aux joueurs est dans ce dossier.
 
 **Un seul fichier sur Nexus : le mod déjà construit pour la 1.09**, comme Repair Tool
 (<https://www.nexusmods.com/bloodborne/mods/858>). Nexus n'accueille aucun exécutable : son analyse antivirus a mis en
@@ -79,7 +79,8 @@ proposée par défaut est `1` : toujours saisir celle de `Directory.Build.props`
 
 Puis reporter `page`, `modId` et `fileId` dans `release/nexus.json` : `modId` (*Unique Mod ID*) et `fileId` (*File
 ID*) sont les identifiants de l'onglet *Advanced* du fichier (Manage → Files → ⋮ → Advanced) ; `modId` n'est pas le
-numéro de l'URL. Vérifier avec `python -m release.nexus check --version <version>`.
+numéro de l'URL. Pour ce mod : page 861, `modId` `11630771438429`, `fileId` `8523357`. Vérifier avec
+`python -m release.nexus check --version <version>`.
 
 ## Images
 
