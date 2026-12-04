@@ -3,18 +3,18 @@ https://github.com/LINDECKER-Charles/bloodborne-mod-madaras-forever
 
 === ENGLISH ===
 
-WARNING: IN DEVELOPMENT, NOT STABLE. This build is tested on the game files, not yet played. Back up your saves,
-and report what you see on the GitHub page.
-
 Once Valtr's quest is over, the game never offers the Younger Madaras Twin's summon again. With this mod, as long as
 you wear the Impurity rune and Madaras is alive, his summon mark shows again in the Forbidden Woods, at Byrgenwerth
-and in the Hunter's Nightmare, on the game's other conditions (Old Hunter Bell, the area's boss alive).
+and in the Hunter's Nightmare, on the game's other conditions (Old Hunter Bell, the area's boss alive). Confirmed in
+game on bbport and shadPS4.
 
 This archive holds a tool, not game files. It builds the mod on your machine from YOUR OWN copy of Bloodborne
 (PS4 CUSA03173, patch 1.09), for bbport or shadPS4. The mod is a bbmod package: the tool merges it with your other
 bbmod mods into the zz-bbmod folder.
 
 INSTALL
+  If you installed the ready-to-use file (mods\MadarasForever, or its files in <game>-mods), remove it first: the
+  tool refuses to install over it.
   Close the game. Double-click install-bbport.cmd (bbport) or install-shadps4.cmd (shadPS4), then start the game.
   bbport: the tool finds bbport above the game its launcher plays and shows the folders it uses. Not found? Drop your
   bbport folder (the one holding Bloodborne.exe) onto the .cmd file. Keep zz-bbmod last in "Mods & patches".
@@ -37,19 +37,18 @@ Documentation, in-game checks and source code: see the GitHub page above.
 
 === FRANÇAIS ===
 
-ATTENTION : EN DÉVELOPPEMENT, PAS STABLE. Cette version est testée sur les fichiers du jeu, pas encore jouée.
-Sauvegarde tes parties, et signale ce que tu observes sur la page GitHub.
-
 Une fois la quête de Valtr finie, le jeu ne propose plus jamais l'invocation du cadet des jumeaux Madaras. Avec ce
 mod, tant que tu portes la rune Impurity et que Madaras est en vie, sa marque d'invocation réapparaît dans les Bois
 interdits, à Byrgenwerth et dans le Cauchemar du chasseur, aux autres conditions du jeu (Cloche de chasseur du temps
-jadis, boss de la zone en vie).
+jadis, boss de la zone en vie). Confirmé en jeu sous bbport et sous shadPS4.
 
 Cette archive contient un outil, pas de fichier du jeu. Il construit le mod sur ta machine depuis TA PROPRE copie de
 Bloodborne (PS4 CUSA03173, version 1.09), pour bbport ou shadPS4. Le mod est un paquet bbmod : l'outil le fusionne
 avec tes autres mods bbmod dans le dossier zz-bbmod.
 
 INSTALLER
+  Si tu as installé le fichier prêt à l'emploi (mods\MadarasForever, ou ses fichiers dans <jeu>-mods), retire-le
+  d'abord : l'outil refuse de s'installer par-dessus.
   Ferme le jeu. Double-clique install-bbport.cmd (bbport) ou install-shadps4.cmd (shadPS4), puis lance le jeu.
   bbport : l'outil trouve bbport au-dessus du jeu que lance son launcher et affiche les dossiers retenus.
   Introuvable ? Glisse ton dossier bbport (celui qui contient Bloodborne.exe) sur le .cmd. Garde zz-bbmod en dernier
