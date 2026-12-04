@@ -49,9 +49,10 @@ jeu** : bbport charge aussi le dossier `<jeu>-mods` de shadPS4. Deux façons :
 ### 1. Prêt à l'emploi, depuis GitHub ou Nexus Mods
 
 Le mod déjà construit pour la 1.09 : `bb-madaras-forever-<version>-ready-1.09.zip` de la
-[dernière release](https://github.com/LINDECKER-Charles/bloodborne-mod-madaras-forever/releases/latest). C'est une
-simple archive, sans exécutable : les trois fichiers d'événements du jeu des Bois interdits, de Byrgenwerth et du
-Cauchemar du chasseur, avec les événements du mod ajoutés.
+[dernière release](https://github.com/LINDECKER-Charles/bloodborne-mod-madaras-forever/releases/latest), ou le même
+fichier sur [Nexus Mods](https://www.nexusmods.com/bloodborne/mods/861). C'est une simple archive, sans exécutable :
+les trois fichiers d'événements du jeu des Bois interdits, de Byrgenwerth et du Cauchemar du chasseur, avec les
+événements du mod ajoutés.
 
 - **bbport** : extrayez-la dans le dossier `mods` de bbport pour obtenir `mods\MadarasForever\dvdroot_ps4`, puis
   relancez le jeu : bbport active seul le nouveau dossier.

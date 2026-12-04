@@ -47,9 +47,9 @@ also loads shadPS4's `<game>-mods` folder. Two ways:
 ### 1. Ready to use, from GitHub or Nexus Mods
 
 The mod already built for patch 1.09: `bb-madaras-forever-<version>-ready-1.09.zip` from the
-[latest release](https://github.com/LINDECKER-Charles/bloodborne-mod-madaras-forever/releases/latest). It is a plain
-archive, no executable: the game's three event files of the Forbidden Woods, Byrgenwerth and the Hunter's Nightmare,
-with the mod's events added.
+[latest release](https://github.com/LINDECKER-Charles/bloodborne-mod-madaras-forever/releases/latest), or the same
+file on [Nexus Mods](https://www.nexusmods.com/bloodborne/mods/861). It is a plain archive, no executable: the game's
+three event files of the Forbidden Woods, Byrgenwerth and the Hunter's Nightmare, with the mod's events added.
 
 - **bbport**: extract it into bbport's `mods` folder so that you get `mods\MadarasForever\dvdroot_ps4`, then restart
   the game: bbport enables the new folder by itself.
