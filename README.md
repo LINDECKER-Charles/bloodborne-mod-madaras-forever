@@ -24,10 +24,14 @@
 > [report what you see](https://github.com/LINDECKER-Charles/bloodborne-mod-madaras-forever/issues/new?template=bug_report.yml),
 > whether it works or not.
 
+<p align="center"><img src="docs/images/banner.png" alt="Madaras forever — the Younger Madaras Twin stays summonable once Valtr's quest is over" width="100%"></p>
+
 <p align="center">
   The Younger Madaras Twin stays summonable once Valtr's quest is over.<br>
   <b>Becoming the League's master no longer costs you your summon.</b>
 </p>
+
+<p align="center"><img src="docs/images/how-it-works.png" alt="In the game, ending Valtr's quest and taking the Master's Iron Helm makes Madaras' summon mark disappear for good; with the mod, wear the Impurity rune, his mark is back in the Forbidden Woods, at Byrgenwerth and in the Hunter's Nightmare, ring the Old Hunter Bell and he comes" width="100%"></p>
 
 In the game, taking the Master's Iron Helm at the end of Valtr's quest makes you the League's master, and the game
 then never shows Madaras' summon mark again, in any New Game+: the save is locked. With the mod, as long as you wear
@@ -40,6 +44,8 @@ It only adds events to the game's event files, so it stays active online under b
 your other bbmod mods into `zz-bbmod`, on top of the files the game loads, instead of replacing them.
 
 ## Install
+
+<p align="center"><img src="docs/images/install.png" alt="Install: get the development build or build from source, double-click install-bbport.cmd or drop the shadPS4 game folder onto install-shadps4.cmd, keep zz-bbmod last, then start the game" width="100%"></p>
 
 There is no release while the mod is in development. Two ways to try it:
 
@@ -95,5 +101,7 @@ How it works, its safety checks and limits, the in-game checks still open, the c
 ---
 
 <sub>Unofficial fan project, not affiliated with or endorsed by FromSoftware or Sony Interactive Entertainment.
-Bloodborne is a trademark of Sony Interactive Entertainment. Code under the [MIT license](LICENSE). The Bloodborne
-Legendary Run logo belongs to its project and is not covered by the MIT license ([credits](docs/images/CREDITS.md)).</sub>
+Bloodborne is a trademark of Sony Interactive Entertainment. Code under the [MIT license](LICENSE). The illustrations
+show game imagery © FromSoftware / Sony Interactive Entertainment, via bloodborne-wiki.com, and the Bloodborne
+Legendary Run logo belongs to its project: neither is covered by the MIT license
+([credits](docs/images/CREDITS.md)).</sub>
