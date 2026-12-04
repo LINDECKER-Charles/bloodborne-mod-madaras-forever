@@ -1,9 +1,9 @@
 {
-  "page": null,
-  "modId": null,
+  "page": "https://www.nexusmods.com/bloodborne/mods/861",
+  "modId": "11630771438429",
   "files": {
     "ready": {
-      "fileId": null,
+      "fileId": "8523357",
       "displayName": "Madaras forever {version} (game 1.09)",
       "archiveName": "bb-madaras-forever-{version}-ready-1.09.zip",
       "description": "docs/nexus/ready-description.txt"
